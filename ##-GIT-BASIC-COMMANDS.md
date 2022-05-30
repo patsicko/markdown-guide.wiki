@@ -93,9 +93,7 @@ The git status command will only show us uncommitted changes. To view  the histo
 git log
 When you execute this command, Git will output information about our one and only commit, which should look something like this:
 
-
-
-![image](https://user-images.githubusercontent.com/63926982/170973231-3f73b3b5-0c33-4b0f-bf7f-8399c79ea7a1.png)
+![log](https://user-images.githubusercontent.com/63926982/170974127-c123533e-f69a-498f-95aa-eb7e634eb4fd.png)
 
 The commit identified with a very large, very random-looking string *( 3db3351b538d2c9fe1df78ef5292fada3ab395db)* This is a SHA-1 cheksum of a commit’s contents, which ensures that the commit will never be corrupted without Git knowing about it.
 
