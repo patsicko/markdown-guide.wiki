@@ -51,9 +51,9 @@ In this case, the new (or untracked), deleted and modified files will be added t
 Alternatively, you can use the “git add” followed by a “.” which stands for “current directory”. However, using the “.” syntax implies that you are currently at the top of your project folder hierarchy. As a consequence, if you don’t use it at the top of your project hierarchy, you will only add files in the current working directory.
 
 
-````git add -A 
+`git add -A`
 
-git add .```` 
+`git add .`
 
 (At the root of your project folder.)
 
