@@ -41,9 +41,9 @@ Superscript | <sup> </sup> |   | <sup>This is a superscript text</sup>
 ## Quoting code
 
 You can call out code or a command within a sentence with single backticks. The text within the backticks will not be formatted. 
-`
- Use `git status` to list all new or modified files that haven't yet been committed.
-`
+
+ Use \`git status`\ to list all new or modified files that haven't yet been committed.
+
 #### output
 Use `git status` to list all new or modified files that haven't yet been committed.
 `
