@@ -76,11 +76,11 @@ Note: The head is separated from the body with an empty space, and the body sepa
 
 feat: User signup
 
-- Write signup failing test
+\- Write signup failing test
 
-- Add signup controller
+\- Add signup controller
 
-- Add signup endpoint
+\- Add signup endpoint
 
 [Finishes#1111111]
 
