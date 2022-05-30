@@ -100,5 +100,6 @@ To create an unordered list, add dashes `(-)`, asterisks `(*)`, or plus signs `(
 To quickly turn a URL or email address into a link, enclose it in angle brackets.
 
 <https://github.com/patsicko/markdown-guide>
+
 <patsicko@gmail.com>
 
