@@ -90,14 +90,15 @@ feat: User signup
 
 The git status command will only show us uncommitted changes. To view  the history of our project, we need a new command.
 
-git log
+`git log`
+
 When you execute this command, Git will output information about our one and only commit, which should look something like this:
 
 ![log](https://user-images.githubusercontent.com/63926982/170974127-c123533e-f69a-498f-95aa-eb7e634eb4fd.png)
 
 The commit identified with a very large, very random-looking string *( 3db3351b538d2c9fe1df78ef5292fada3ab395db)* This is a SHA-1 cheksum of a commit’s contents, which ensures that the commit will never be corrupted without Git knowing about it.
 
-Note: In cryptography, SHA-1 (Secure Hash Algorithm 1) is a cryptographic hash function which takes an input and produces a 160-bit (20-byte) hash value known as a message digest – typically rendered as a hexadecimal number, 40 digits long. It was designed by the United States National Security Agency, and is a U.S. Federal Information Processing Standard.
+Note: In cryptography, *SHA-1* (Secure Hash Algorithm 1) is a cryptographic hash function which takes an input and produces a 160-bit (20-byte) hash value known as a message digest – typically rendered as a hexadecimal number, 40 digits long. It was designed by the United States National Security Agency, and is a U.S. Federal Information Processing Standard.
 
    ## Configure Git
 Before committing any more snapshots, we should probably tell Git who we are, we can do this with the git config command:
@@ -125,7 +126,7 @@ git commit -m “feat/bug/chore:Title
 
 ## How you can clone a remote repository
 
-Login into  your Github account and go to Repository. Go to New on upper right corner.
+Login into  your *Github* account and go to Repository. Go to New on upper right corner.
 
 
                            
