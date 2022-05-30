@@ -217,3 +217,6 @@ First, you will need to create a new repository on GitHub. For more information,
 ### push changes to github
 
 `git push --set-upstream origin main`
+
+
+![image](https://user-images.githubusercontent.com/63926982/170977284-f0f880d7-5f60-4ceb-8cb7-e0a711a951fd.png)
