@@ -156,3 +156,29 @@ When a repository is successfully created, you can clone it on your local comput
 Click on your repository name and on upper right corner, go to code.
 Below HTTPS click on copy icon(two papers like image)  . The link will be immediately copied. Go to your local computer where you want to put a copy of your remote repository.
 Open terminal and type git clone and immediately paste the copied link here.
+
+### change into the `repo` directory
+
+`cd repo`
+
+### create a new branch to store any new changes
+
+`git branch my-branch`
+
+### switch to that branch (line of development)
+
+`git checkout my-branch`
+
+### make changes, for example, edit `file1.md` and `file2.md` using the text editor
+
+### stage the changed files
+
+`git add file1.md file2.md`
+
+### take a snapshot of the staging area (anything that's been added)
+
+`git commit -m "my snapshot"`
+
+### push changes to github
+
+`git push --set-upstream origin my-branch`
