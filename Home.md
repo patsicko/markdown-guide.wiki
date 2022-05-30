@@ -55,11 +55,11 @@ git commit
 
 ## Links
 You can create an inline link by wrapping link text in brackets [ ], and then wrapping the URL in parentheses ( ).
-    eg: `Consult [patsicko wiki on github for Markdown guide](https://github.com/patsicko/book-app-store/wiki)`
+    eg: `Consult [patsicko wiki on github for Markdown guide](https://github.com/patsicko/markdown-guide/wiki)`
 
 output:
 
-Consult [patsicko wiki on github for Markdown guide](https://github.com/patsicko/book-app-store/wiki)
+Consult [patsicko wiki on github for Markdown guide](https://github.com/patsicko/markdown-guide/wiki)
 
 ## Add an image
 
