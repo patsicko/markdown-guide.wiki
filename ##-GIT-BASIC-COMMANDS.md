@@ -52,7 +52,10 @@ Alternatively, you can use the “git add” followed by a “.” which stands 
 
 
 ``git add -A 
-git add .`` (At the root of your project folder.)
+
+git add .`` 
+
+(At the root of your project folder.)
 
 Commit the Snapshot
 
