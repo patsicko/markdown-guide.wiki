@@ -51,9 +51,9 @@ In this case, the new (or untracked), deleted and modified files will be added t
 Alternatively, you can use the “git add” followed by a “.” which stands for “current directory”. However, using the “.” syntax implies that you are currently at the top of your project folder hierarchy. As a consequence, if you don’t use it at the top of your project hierarchy, you will only add files in the current working directory.
 
 
-``git add -A 
+````git add -A 
 
-git add .`` 
+git add .```` 
 
 (At the root of your project folder.)
 
@@ -73,9 +73,13 @@ You will describe all of changes you made in that commit in the body outlined as
 The commit message footer, must be inside square bracket, and starts with {Finishes, Delivers}, followed by hash (#) followed by pivotal tracker ID
 Note: The head is separated from the body with an empty space, and the body separated from the footer with empty space
 ## Example of the commit message
+
 feat: User signup
+
 - Write signup failing test
+
 - Add signup controller
+
 - Add signup endpoint
 
 [Finishes#1111111]
@@ -90,12 +94,14 @@ git log
 When you execute this command, Git will output information about our one and only commit, which should look something like this:
 
 commit 3db3351b538d2c9fe1df78ef5292fada3ab395db (HEAD -> develop, origin/develop)
+
 *Author*: MANIBAHO Patrick <patsicko@gmail.com>
+
 *Date*:   Tue Dec 14 20:29:36 2021 +0200
 
     next web homepage
 
-The commit identified with a very large, very random-looking string( 3db3351b538d2c9fe1df78ef5292fada3ab395db) This is a SHA-1 cheksum of a commit’s contents, which ensures that the commit will never be corrupted without Git knowing about it.
+The commit identified with a very large, very random-looking string *( 3db3351b538d2c9fe1df78ef5292fada3ab395db)* This is a SHA-1 cheksum of a commit’s contents, which ensures that the commit will never be corrupted without Git knowing about it.
 
 Note: In cryptography, SHA-1 (Secure Hash Algorithm 1) is a cryptographic hash function which takes an input and produces a 160-bit (20-byte) hash value known as a message digest – typically rendered as a hexadecimal number, 40 digits long. It was designed by the United States National Security Agency, and is a U.S. Federal Information Processing Standard.
 
@@ -110,8 +116,10 @@ Remember to replace Your Name and your.email@example.com with your actual name a
 The -m option in commit command lets you specify a commit message on the command line instead of opening a text editor.
 Thus, the commit command will look as follow.
 
-git commit -m “feat/bug/chore:Title                                                   
- -Body(In imperative model)               
+git commit -m “feat/bug/chore:Title 
+                                                  
+ -Body(In imperative model) 
+              
   [Finishes/Delivers#Pivot tracker]”       
 
 `git merge`: Merges lines of development together. This command is typically used to combine changes made on two distinct branches. For example, a developer would merge when they want to combine changes from a feature branch into the main branch for deployment.
@@ -137,8 +145,10 @@ Login into  your Github account and go to Repository. Go to New on upper right c
 
 
 ### Input Repository name 
+
 For more information about the best practices for naming a git repository, go to 
 [Nezago guidelines](https://github.com/nezago/nezago-guidelines/wiki/Convetions-and-bestpractices-used-at-nezago)
+
 Add a README file and Create repository
 
 When a repository is successfully created, you can clone it on your local computer.
