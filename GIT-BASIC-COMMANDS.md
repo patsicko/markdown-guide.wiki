@@ -154,7 +154,10 @@ When a repository is successfully created, you can clone it on your local comput
 
 
 Click on your repository name and on upper right corner, go to code.
-Below HTTPS click on copy icon(two papers like image)  . The link will be immediately copied. Go to your local computer where you want to put a copy of your remote repository.
+Below HTTPS click on copy icon(two papers like image)
+![image](https://user-images.githubusercontent.com/63926982/170976221-ddd863b4-d30c-4100-9e31-b033e4a15b3e.png)
+
+  . The link will be immediately copied. Go to your local computer where you want to put a copy of your remote repository.
 Open terminal and type git clone and immediately paste the copied link here.
 
 ### change into the `repo` directory
@@ -182,3 +185,35 @@ Open terminal and type git clone and immediately paste the copied link here.
 ### push changes to github
 
 `git push --set-upstream origin my-branch`
+
+##Start a new repository and publish it to GitHub
+
+First, you will need to create a new repository on GitHub. For more information, see "[Hello World](https://docs.github.com/en/get-started/quickstart/hello-world)." Do not initialize the repository with a README, .gitignore or License file. This empty repository will await your code.
+
+### create a new directory, and initialize it with git-specific functions
+
+`git init my-repo`
+
+### change into the `my-repo` directory
+
+`cd my-repo`
+
+### create the first file in the project
+
+`touch README.md`
+
+### git isn't aware of the file, stage it
+
+`git add README.md`
+
+### take a snapshot of the staging area
+
+`git commit -m "add README to initial commit"`
+
+### provide the path for the repository you created on github
+
+`git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY-NAME.git`
+
+### push changes to github
+
+`git push --set-upstream origin main`
