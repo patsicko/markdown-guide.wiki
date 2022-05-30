@@ -8,8 +8,11 @@ Prepared by: MANIBAHO Patrick
 *A version control system,* or VCS, tracks the history of changes as people and teams collaborate on projects together. As developers make changes to the project, any earlier version of the project can be recovered at any time.
 Developers can review project history to find out:
     • Which changes were made?
+
     • Who made the changes?
+
     • When were the changes made?
+
     • Why were changes needed?
 
 
@@ -23,9 +26,12 @@ To use Git, developers use specific commands to copy, create, change, and combin
 `code` : open vs code through terminal
 `google-chrome`: Open google chrome using terminal
 ### Shortcuts
-`Ctrl +\``: Shortcut to open terminal in vs code
+Ctrl +\`: Shortcut to open terminal in vs code
+
 `Ctrl+Q`: Shortcut to close VS code
+
 `Ctrl + C`: close terminal 
+
 `Ctrl+Alt+T`: Opening Terminal
 
 `git init`: This command initializes the repository as a git repository which enables git’s powerful features. Notice that there is a .git directory in the created repository( you may need to enable hidden files to view this folder).
