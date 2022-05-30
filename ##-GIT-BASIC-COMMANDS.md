@@ -49,8 +49,10 @@ The easiest way to add all files to your Git repository is to use the “git add
 
 In this case, the new (or untracked), deleted and modified files will be added to your Git staging area. We also say that they will be staged.
 Alternatively, you can use the “git add” followed by a “.” which stands for “current directory”. However, using the “.” syntax implies that you are currently at the top of your project folder hierarchy. As a consequence, if you don’t use it at the top of your project hierarchy, you will only add files in the current working directory.
-\$ `git add -A 
-\$ git add .   (At the root of your project folder.)
+
+
+``git add -A 
+git add .`` (At the root of your project folder.)
 
 Commit the Snapshot
 
